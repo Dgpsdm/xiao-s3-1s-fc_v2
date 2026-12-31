@@ -1,5 +1,5 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"C1";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";1;"10µF";;;
-2;"D1, D2, D3, D4";"D_SMA";4;"SS24-MS";;;
-3;"Q1, Q2, Q3, Q4";"SOT-23";4;"SI2300";;;
-4;"R2, R3, R11, R12, R13, R14";"R_1206_3216Metric_Pad1.30x1.75mm_HandSolder";6;"10k";;;
+Designator,Qty,Value/Specs,Footprint,Manufacturer,MPN,Supplier,Supplier SKU / Part #,Alternate / Notes
+C1,1,10uF 25V X5R 10% 0805,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,Samsung Electro-Mechanics,CL21A106KAYNNNE,Robu.in,1544916,Alternate source: Evelta 110-CL21A106KAYNNNE. Minimum spec: 10uF >=10V X5R/X7R 0805
+"D1,D2,D3,D4",4,Schottky 40V 2A SMA (DO-214AC),D_SMA,MSKSEMI,SS24-MS,Robu.in,R241403,Do not substitute the SMAG-package SS24 (Robu R221247)
+"Q1,Q2,Q3,Q4",4,N-channel MOSFET 20V 6A SOT-23,SOT-23,HXY MOSFET,SI2300-HXY,Robu.in,R248300,Robu lists the MPN as SI2300; brand must be HXY MOSFET. Lower-resistance alternate: XBLW AO3416A (Robu R194609)
+"R2,R3,R11,R12,R13,R14",6,10k 1% 0.25W 1206,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,YAGEO,RC1206FR-0710KL,element14 India,9241000,Also listed on Robu.in (SKU to be confirmed on the product page)
