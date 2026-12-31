@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "espdrone")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/espdrone.pretty")(options "")(descr "V2 custom footprints"))
+)
