@@ -1,4 +1,5 @@
 *-backups/
+.history/
 *.lck
 ~*.lck
 fp-info-cache
