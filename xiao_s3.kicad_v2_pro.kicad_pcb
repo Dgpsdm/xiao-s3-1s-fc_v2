@@ -73,7 +73,7 @@
 			(copper_finish "None")
 			(dielectric_constraints no)
 		)
-		(pad_to_mask_clearance 0.05)
+		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
 			(front yes)
@@ -119,12 +119,12 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
+			(subtractmaskfromsilk yes)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "production/gerber/")
 		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
@@ -934,7 +934,7 @@
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "cbe5a05d-851e-4a6f-9241-5851c4c0fbe3")
+			(uuid "c552493f-1b1d-4e43-a429-ab7b6cb9b15b")
 			(effects
 				(font
 					(size 1 1)
@@ -946,7 +946,7 @@
 			(at 0 4.92 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aa716a02-81cd-4158-97d7-0eebac1a355b")
+			(uuid "2ca8a65b-406e-42ad-af84-fc8e5f24a36a")
 			(effects
 				(font
 					(size 1 1)
@@ -958,7 +958,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "abd99c85-b4f9-438a-ae57-fc1f0e776814")
+			(uuid "d96152f3-1132-45e1-b095-29bd4fc42273")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -969,7 +969,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b221fd09-dd40-4bb4-8f3d-868aa98a6372")
+			(uuid "63f8eb32-06bc-4ae3-9915-46e3882af64c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -992,24 +992,8 @@
 		(path "/7988a1c6-e00c-4aad-9ccc-0640a2863c51")
 		(sheetname "/")
 		(sheetfile "xiao_s3.kicad_v2_pro.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.38 3.92)
-			(end 1.38 3.92)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b43ad40a-4837-4fbb-9791-20a9a8f4f96e")
-		)
 		(fp_line
 			(start -1.38 1.27)
 			(end -1.38 3.92)
@@ -1049,16 +1033,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "cc53e80c-521e-454f-819a-9dbd1c1dd27b")
-		)
-		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a20a8c0c-618d-43bb-903e-869726332e5c")
 		)
 		(fp_rect
 			(start -1.77 -1.77)
@@ -1121,23 +1095,29 @@
 			(layer "F.Fab")
 			(uuid "0bea8bae-7ba4-4d8e-9e7b-e4bdd0a194dc")
 		)
-		(pad "1" thru_hole rect
-			(at 0 0 270)
-			(size 1.7 1.7)
-			(drill 1)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 3 1.7)
+			(drill 1
+				(offset 0.8 0)
+			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.1470588235)
 			(net "BAT_L")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "5893c458-8031-4a55-b76a-f90d8b3f7b4e")
 		)
-		(pad "2" thru_hole circle
-			(at 0 2.54 270)
-			(size 1.7 1.7)
-			(drill 1)
+		(pad "2" thru_hole roundrect
+			(at 0 2.54)
+			(size 3 1.7)
+			(drill 1
+				(offset -0.8 0)
+			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(roundrect_rratio 0.1470588235)
 			(net "GND")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
@@ -70866,7 +70846,7 @@
 		(property "Reference" "C3"
 			(at -0.21762 1.8 0)
 			(layer "B.SilkS")
-			(uuid "1bbfa5c7-58cb-48eb-905a-b21f69882932")
+			(uuid "fdc5e45a-6b57-4fd5-a8f9-8d6cc182f533")
 			(effects
 				(font
 					(size 1 1)
@@ -70879,7 +70859,7 @@
 			(at 1.25 -4.4 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8a4b9b59-2e84-4c84-96e2-4cbcc0b6414d")
+			(uuid "a4de6854-6e23-4bfb-a055-abb0d3af976e")
 			(effects
 				(font
 					(size 1 1)
@@ -70892,7 +70872,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dd3cc89b-b117-479b-90c2-3a4a2faf6dc2")
+			(uuid "d42c8fa5-1302-4b91-b9d5-99a926be3e8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -70904,7 +70884,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9cb72c04-17f5-4e41-adf6-e110ea3e0844")
+			(uuid "ddb0996e-5bdb-422d-99b1-b427538ac995")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77618,6 +77598,32 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "a79bc930-3031-4812-9604-53ffe86644e2")
+	)
+	(gr_text "-"
+		(at 136.5 153.5 0)
+		(layer "B.Cu")
+		(uuid "6a868829-32a5-4b95-9815-bebf4fb2a5d1")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "+"
+		(at 145.9 153.6 0)
+		(layer "B.Cu")
+		(uuid "d5c72dec-aa42-4f2e-abd5-b87f86cf8bf6")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
 	)
 	(segment
 		(start 129.065 145.679402)
