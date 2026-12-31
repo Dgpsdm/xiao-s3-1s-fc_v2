@@ -77601,7 +77601,7 @@
 	)
 	(gr_text "-"
 		(at 136.5 153.5 0)
-		(layer "B.Cu")
+		(layer "B.SilkS")
 		(uuid "6a868829-32a5-4b95-9815-bebf4fb2a5d1")
 		(effects
 			(font
@@ -77614,7 +77614,7 @@
 	)
 	(gr_text "+"
 		(at 145.9 153.6 0)
-		(layer "B.Cu")
+		(layer "B.SilkS")
 		(uuid "d5c72dec-aa42-4f2e-abd5-b87f86cf8bf6")
 		(effects
 			(font
