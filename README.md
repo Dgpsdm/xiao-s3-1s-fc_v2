@@ -77,8 +77,8 @@ The board is fabricated and SMT-assembled in India. This matches `production/xia
 
 ## Before ordering
 
-- [ ] **Re-export the fabrication files.** `production/gerber/` and `production/gerber.rar` predate the enlarged `BAT_SMALL1` pads and the `+` / `-` marks. Run DRC, then export Gerbers, drill files and the archive together.
-- [ ] Include **`B.Paste`** in the export. The assembler needs it for the bottom-side stencil. It should have 34 openings.
+- [x] **Re-export the fabrication files.** `production/gerber/` contains the current Gerber layers, job file, and PTH/NPTH drills; `production/gerber.zip` contains that verified batch. Run and review DRC before ordering.
+- [x] Include **`B.Paste`** in the export. The non-empty bottom paste layer is included for the assembler's stencil.
 - [ ] Open the new `B.Silkscreen` Gerber and confirm the `BAT_SMALL1` `+` and `-` are visible.
 - [ ] If fitting an alternate `Q1`–`Q4`, update the value in KiCad and the BOM before ordering.
 - [ ] Check stock and pack sizes for every supplier SKU.
@@ -105,7 +105,7 @@ A reversed diode shorts the battery when its MOSFET turns on.
 
 ## Fabrication
 
-1. After the re-export described above, upload `production/gerber.rar`, or a `.zip` of everything in `production/gerber/` (`.gbr` layers plus the `PTH` and `NPTH` `.drl` files).
+1. Upload `production/gerber.zip` (`.gbr` layers, the `.gbrjob`, and the `PTH` and `NPTH` `.drl` files).
 2. Settings: 2-layer FR4, 1.6 mm, 1 oz copper, tented vias.
 3. The board has plated slots (`U1` pads 15 and 16, 1.8 × 0.9 mm). Confirm the fabricator's preview shows them as slots.
 4. The mounting holes are drawn on `Edge.Cuts`, so the `NPTH` drill file is empty by design.
@@ -156,7 +156,7 @@ Battery positive is `BAT_SMALL1` pin 1 (`BAT_L`), the pad on the `M4` side. Pin 
 │   └── footprints/espdrone.pretty/   # XIAO and MPU header footprints
 ├── production/
 │   ├── gerber/                       # .gbr layers, .drl drills, .gbrjob
-│   ├── gerber.rar                    # The same files, archived
+│   ├── gerber.zip                    # The same files, archived
 │   ├── xiao_s3.kicad_v2_pro.csv      # BOM
 │   └── xiao_s3.kicad_v2_pro-all-pos.csv  # CPL / pick-and-place
 ├── AIREVIEW.md                       # Design-review brief
