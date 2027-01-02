@@ -72,11 +72,7 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "copper_edge_clearance|129065000|121750000|c4d9dda0-ad89-4305-8b29-978463316c84|a6540a40-abf6-4d2c-a024-d0f70adbf73f",
-          ""
-        ],
-        [
-          "copper_edge_clearance|150700000|121450000|a79bc930-3031-4812-9604-53ffe86644e2|45c31770-f12f-40a9-9c78-c00cdb7d5f94",
+          "copper_edge_clearance|150700000|141150000|f3e3dbac-ade4-4100-b3ec-a134c81acbd4|45c31770-f12f-40a9-9c78-c00cdb7d5f94",
           ""
         ],
         [
