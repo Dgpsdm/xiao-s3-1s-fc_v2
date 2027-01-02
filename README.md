@@ -79,7 +79,7 @@ The board is fabricated and SMT-assembled in India. This matches `production/xia
 
 - [x] **Re-export the fabrication files.** `production/gerber/` contains the current Gerber layers, job file, and PTH/NPTH drills; `production/gerber.zip` contains that verified batch. Run and review DRC before ordering.
 - [x] Include **`B.Paste`** in the export. The non-empty bottom paste layer is included for the assembler's stencil.
-- [ ] Open the new `B.Silkscreen` Gerber and confirm the `BAT_SMALL1` `+` and `-` are visible.
+- [x] Confirm the regenerated `B.Silkscreen` contains the `JUSense` logo and the `BAT_SMALL1` `+` / `-` marks.
 - [ ] If fitting an alternate `Q1`–`Q4`, update the value in KiCad and the BOM before ordering.
 - [ ] Check stock and pack sizes for every supplier SKU.
 - [ ] Check every bottom-side part in the assembler's placement preview or first-article photo (table below).
@@ -153,7 +153,7 @@ Battery positive is `BAT_SMALL1` pin 1 (`BAT_L`), the pad on the `M4` side. Pin 
 ├── sym-lib-table, fp-lib-table       # Library tables (${KIPRJMOD} paths)
 ├── lib/
 │   ├── symbols/esp.kicad_sym
-│   └── footprints/espdrone.pretty/   # XIAO and MPU header footprints
+│   └── footprints/espdrone.pretty/   # XIAO, MPU header, and JUSense logo
 ├── production/
 │   ├── gerber/                       # .gbr layers, .drl drills, .gbrjob
 │   ├── gerber.zip                    # The same files, archived
